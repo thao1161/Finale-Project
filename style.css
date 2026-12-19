@@ -121,11 +121,3 @@ th {
     margin-bottom: 16px;
     overflow-wrap: anywhere;
 }
-
-.site-footer {
-    margin-top: 40px;
-    padding-top: 12px;
-    border-top: 1px solid #d5e0e6;
-    color: #666;
-    font-size: 10pt;
-}
